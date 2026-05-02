@@ -1,0 +1,51 @@
+/* Fondo */
+body {
+    background-color: rgb(63, 131, 199);
+    color: rgb(255, 255, 255);
+}
+
+/* Título Central*/
+h1 {
+  font-family: "Peralta", serif;
+  font-weight: 400;
+  font-size: 80px;
+  text-align: center;
+  color: black;
+  text-shadow: 2px 2px 5px white;
+  font-weight: bold;
+}
+
+/* Alineación del encabezado */
+.Encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Animaciones */
+.animado {
+  animation: subirBajar 1.50s infinite;
+}
+
+@keyframes subirBajar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+/* Subtítulos */
+.Subtítulo {
+    font-size: 80px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.T-Imagen{
+    font-size: 30px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Párrafos */
+p {
+  font-size: 15px;
+  color:rgb(249, 216, 30)
+}
