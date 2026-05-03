@@ -19,27 +19,37 @@ h1 {
   font-weight: bold;
 }
 
-/* Alineación del encabezado */
+/* Elementos del encabezado */
 .Encabezado {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-
-/* Contenido */
+/* Galería */
 .Subtítulo {
-  font-size: 3.5rem;
+  font-size: 2rem;
   font-family: 'Times New Roman', Times, serif;
 }
 
+.Caja{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  justify-content: center;
+  gap: 20px;
+}
+
+.Tarjeta{
+  text-align: center;
+}
+
 .T-Imagen{
-  font-size: 1.25rem;
+  font-size: 1rem;
   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 img {
-  max-width: 60%;
+  max-width: 90%;
   height: auto;
 }
 
@@ -50,7 +60,7 @@ p {
 }
 
 /* Animaciones */
-.animado {
+.animar {
   animation: subirBajar 1.50s infinite ease-in-out;
 }
 
@@ -63,13 +73,13 @@ p {
 /* Adaptación para dispositivos móviles */
 @media (max-width: 768px) {
   h1 {
-    font-size: 2.5rem;
+    font-size: 2.75rem;
   }
   img {
     max-width: 90%;
   }
   .Subtítulo {
-  font-size: 2rem;
+  font-size: 1.2rem;
   }
   .T-Imagen{
   font-size: 0.78rem;
@@ -77,6 +87,9 @@ p {
   .Encabezado {
   flex-direction: column;
   align-items: center;
-  gap: -40px;
+  }
+  .Caja{
+    grid-template-columns: 1fr;
+    align-items: center;
   }
 }
